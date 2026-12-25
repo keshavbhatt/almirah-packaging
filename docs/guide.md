@@ -52,7 +52,8 @@ Click a photo, a PDF, a text, a video or a sound: it opens inside the window. No
 written to the disk.
 
 **Save a copy** puts a normal file outside, for sending or printing. In a folder, the menu with the
-three dots saves all its files at once. The copy outside is not locked.
+three dots saves all its files at once. **Backup and repair, Save everything outside** takes out all
+files, notes and records together. The copies outside are not locked.
 
 ## Notes, passwords and papers
 
