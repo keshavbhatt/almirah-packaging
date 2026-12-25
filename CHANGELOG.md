@@ -1,0 +1,42 @@
+# Changelog
+
+All notable changes to Almirah. The format follows Keep a Changelog.
+
+## [0.1.0] - unreleased
+
+### Added
+
+- Make an Almirah: a private place on your computer that only your password opens.
+- Almirah tells you while you type whether a password is easy to guess.
+- Make a spare key for the day you forget your password: print it, save it on a USB stick or write it down.
+- Forgot the password? The spare key opens your Almirah and lets you choose a new one.
+- Keep notes, logins, cards, bank details, IDs, software keys and Wi-Fi details, with fields of your own.
+- Add photos, videos, documents and whole folders. Almirah checks each locked copy before it asks about the original.
+- Look at photos, PDFs, text, videos and sounds inside Almirah, without an open copy on the disk.
+- Sort files into folders, give them tags, and attach them to a record, such as the scan to the passport.
+- Save a normal copy of one file, some or all of them outside, at any time.
+- Make types of your own, for medicines or a pet, with the fields you want.
+- Print a note or a record, or save a copy outside.
+- Changes from another computer come in while Almirah is open.
+- Find anything by typing a few letters. Mark what you use most as a favorite.
+- Almirah reminds you before a passport or a card expires.
+- Write notes with headings, lists and links, and see how they will look.
+- Get a strong password suggested, as words that are easy to type or as letters and numbers.
+- Earlier passwords are kept, in case a website still asks for an old one.
+- Almirah locks itself when nobody uses it, when the screen locks and when the computer sleeps.
+- Change your password at any time. Your files stay as they are.
+- After five wrong passwords Almirah waits before the next try.
+- Keep Almirah in any folder: on a USB stick, or in one that Dropbox, OneDrive or Syncthing copies.
+- Keep more than one Almirah, each with its own password.
+- Almirah tells you when it is open on another computer, and lets you open it only to read.
+- A copied password is cleared from the clipboard after 30 seconds.
+- Deleted items stay in Recently deleted for 30 days.
+- What you were typing is still there after Almirah locks.
+- If two computers changed the same item, both versions are kept until you choose.
+- Back up everything to a USB drive or another folder, every day by itself. Each copy is read back and checked.
+- Go back to an earlier day. What you have now stays as it is.
+- Check my Almirah looks for damage, and repairs it from the backup.
+- Move your Almirah to another folder or drive.
+- Bring your passwords along from a browser or another password manager. You see what is in the file first.
+- Almirah can stay in the tray when you close its window, and start with the computer. It is locked there, and daily backups go on.
+- Opening Almirah a second time shows the window that is there already.
