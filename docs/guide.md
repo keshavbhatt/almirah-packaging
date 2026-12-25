@@ -35,8 +35,8 @@ The spare key opens your Almirah on the day you forget the password. You can
 
 Keep it in another place than the computer. Whoever has the spare key can open your Almirah.
 
-To use it, choose **Forgot the password?** on the first screen. Then you choose a new password.
-Making a new spare key ends the old one: Settings, Safety.
+To use it, choose **I forgot my password** on the first screen. Then you choose a new password.
+Making a new spare key ends the old one: Settings, Password and key.
 
 ## Put files in
 
@@ -51,8 +51,8 @@ Under **Files** you make folders, give files tags and change between pictures an
 Click a photo, a PDF, a text, a video or a sound: it opens inside the window. No unlocked copy is
 written to the disk.
 
-**Save a copy** puts a normal file outside, for sending or printing. Settings, Backup and repair,
-can save everything outside at once. The copy outside is not locked.
+**Save a copy** puts a normal file outside, for sending or printing. In a folder, the menu with the
+three dots saves all its files at once. The copy outside is not locked.
 
 ## Notes, passwords and papers
 
@@ -75,7 +75,7 @@ added. Delete the file afterwards: it is not locked.
 ## Locking
 
 **Lock** or Ctrl+L locks at once. Almirah also locks itself after 5 minutes without use, when the
-screen locks and when the computer sleeps. Settings, Safety, changes this. What you were typing is
+screen locks and when the computer sleeps. Settings, Locking, changes this. What you were typing is
 still there when you open it again.
 
 After five wrong passwords Almirah waits a little before the next try, and a little longer each time.

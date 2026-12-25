@@ -14,7 +14,7 @@ All notable changes to Almirah. The format follows Keep a Changelog.
 - Add photos, videos, documents and whole folders. Almirah checks each locked copy before it asks about the original.
 - Look at photos, PDFs, text, videos and sounds inside Almirah, without an open copy on the disk.
 - Sort files into folders, give them tags, and attach them to a record, such as the scan to the passport.
-- Save a normal copy of one file, some or all of them outside, at any time.
+- Save a normal copy of one file, several or a whole folder outside, at any time.
 - Make types of your own, for medicines or a pet, with the fields you want.
 - Print a note or a record, or save a copy outside.
 - Changes from another computer come in while Almirah is open.
