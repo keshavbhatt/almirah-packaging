@@ -3,8 +3,8 @@
 For people who want to know before they trust it. The short version: your password makes the key,
 the key locks everything, and neither leaves your computer.
 
-This describes the first test versions. The format may still change before 1.0. An
-outside review of the encryption has not been done yet; this page will say so when it has.
+This describes the first test versions. The format may still change before 1.0. Nobody outside
+has reviewed the encryption yet; this page will say so when somebody has.
 
 ## What is used
 
@@ -21,8 +21,10 @@ many programs use.
 
 ## What can be seen without the password
 
-Somebody who has the folder can see that it is an Almirah, how many files are in it, their rough
-sizes, and when they were saved. Not their names or kinds.
+Somebody who has the folder can see its name and that it is an Almirah, how many files are in it,
+their rough sizes, when and how often it was saved and from how many computers, whether it has a
+spare key, and whether it is open now. Not the names or kinds of the files, and nothing of what is
+in them.
 
 ## What it does not protect from
 
@@ -30,8 +32,11 @@ sizes, and when they were saved. Not their names or kinds.
 - **What the computer itself writes down**, such as the swap or hibernation file. Turn on disk
   encryption in your system settings to protect that.
 - **A guessable password.** The best lock does not help when the key is "password1".
-- **Somebody who puts an older copy of the folder in place of yours.** Almirah notices this only on a
-  computer that has seen the newer one.
+- **Somebody who puts an older copy of the folder in place of yours.** Almirah does not notice this
+  yet.
+- **An old password together with an old copy.** Somebody who has a copy from before you changed the
+  password, and knows the old password, can open that copy. With it they can also open a newer copy.
+  When a password became known, make a new Almirah and move your things there.
 - **The original files.** A file in the trash, or deleted, can often be found again by experts.
 
 ## Almirah and the internet
