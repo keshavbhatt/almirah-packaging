@@ -38,6 +38,8 @@ All notable changes to Almirah. The format follows Keep a Changelog.
 - If two computers changed the same item, both versions are kept until you choose.
 - Back up everything to a USB drive or another folder, every day by itself. Each copy is read back and checked.
 - Almirah tells you when an older copy of your folder is in its place, and when an earlier password opens it again.
+- If somebody knew your password, make a completely new lock: an old password with an old copy then no longer opens
+  what you add or change.
 - Go back to an earlier day. What you have now stays as it is.
 - Check my Almirah looks for damage, and repairs it from the backup.
 - Move your Almirah to another folder or drive.

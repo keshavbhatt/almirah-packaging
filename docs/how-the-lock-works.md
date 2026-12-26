@@ -38,7 +38,10 @@ in them.
   was moved by hand.
 - **An old password together with an old copy.** Somebody who has a copy from before you changed the
   password, and knows the old password, can open that copy. With it they can also open a newer copy.
-  When a password became known, make a new Almirah and move your things there.
+  When a password became known, change it, then choose "Make a new lock" in Settings, under
+  "Password and key". Everything is locked again with a new key, so the old password with the old
+  copy does not open what you add or change afterwards. The copy they already have stays open to
+  them: change the passwords that were in it. Backups made before still have the old lock.
 - **The original files.** A file in the trash, or deleted, can often be found again by experts.
 
 ## Almirah and the internet
