@@ -32,8 +32,10 @@ in them.
 - **What the computer itself writes down**, such as the swap or hibernation file. Turn on disk
   encryption in your system settings to protect that.
 - **A guessable password.** The best lock does not help when the key is "password1".
-- **Somebody who puts an older copy of the folder in place of yours.** Almirah does not notice this
-  yet.
+- **Somebody who puts an older copy of the folder in place of yours.** Almirah remembers on each
+  computer what was open there last, and tells you when an older one is in its place. It cannot know
+  this on a computer that never had the newer one, after its settings were lost, or when the folder
+  was moved by hand.
 - **An old password together with an old copy.** Somebody who has a copy from before you changed the
   password, and knows the old password, can open that copy. With it they can also open a newer copy.
   When a password became known, make a new Almirah and move your things there.
