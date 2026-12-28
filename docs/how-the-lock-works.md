@@ -3,8 +3,8 @@
 For people who want to know before they trust it. The short version: your password makes the key,
 the key locks everything, and neither leaves your computer.
 
-This describes the first test versions. The format may still change before 1.0. Nobody outside
-has reviewed the encryption yet; this page will say so when somebody has.
+This describes Almirah 1.0 and later. An Almirah made with 1.0 can be opened by every later version.
+Nobody outside has reviewed the encryption yet; this page will say so when somebody has.
 
 ## What is used
 
