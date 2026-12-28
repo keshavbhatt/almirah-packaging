@@ -6,13 +6,38 @@ Almirah is a cupboard with a lock on your own computer. Put in documents, photos
 passwords, close it, and only your password opens it again. Everything stays on your computer: nothing
 is uploaded.
 
+<p align="center">
+  <a href="https://snapcraft.io/almirah"><img src="screenshots/badges/snap-store.png" alt="Get it from the Snap Store" height="56"></a>
+  <a href="https://github.com/keshavbhatt/almirah-packaging/releases/latest"><img src="screenshots/badges/appimage.png" alt="Download as an AppImage" height="56"></a>
+</p>
+
 <!-- screenshots:lead:begin -->
 ![Your private files, locked](screenshots/store/01-files.png)
 
 <p align="center">Encrypted file vault with folders and large pictures: photos and documents, locked on this computer.</p>
 <!-- screenshots:lead:end -->
 
-There is no download yet.
+## Install on Linux
+
+On any Linux distribution with [snap](https://snapcraft.io/docs/installing-snapd):
+
+```sh
+sudo snap install almirah
+```
+
+To reach USB sticks and other drives, allow it once: `sudo snap connect almirah:removable-media`.
+
+### AppImage
+
+For a distribution without snap, download `almirah-<version>-x86_64.AppImage` from the
+[latest release](https://github.com/keshavbhatt/almirah-packaging/releases/latest), then:
+
+```sh
+chmod +x almirah-*-x86_64.AppImage
+./almirah-*-x86_64.AppImage
+```
+
+It needs nothing installed and runs on distributions from 2022 on (x86_64). It does not update itself.
 
 ## Features
 
