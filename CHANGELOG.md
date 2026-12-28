@@ -11,6 +11,7 @@ All notable changes to Almirah. The format follows Keep a Changelog.
 - Make a spare key for the day you forget your password: print it, save it on a USB stick or write it down.
 - See where your Almirah is kept, how big it is and when it was backed up, under its name at the top.
 - Forgot the password? The spare key opens your Almirah and lets you choose a new one.
+- An Almirah made with one of the first test versions opens again.
 - Keep notes, logins, cards, bank details, IDs, software keys and Wi-Fi details, with fields of your own.
 - Add photos, videos, documents and whole folders. Almirah checks each locked copy before it asks about the original.
 - Look at photos, PDFs, text, videos and sounds inside Almirah, without an open copy on the disk.
