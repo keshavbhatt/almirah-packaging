@@ -27,7 +27,7 @@ All notable changes to Almirah. The format follows Keep a Changelog.
   and can be renamed and changed.
 - Print a note or a record, after a word about hidden values, or save a copy outside. Only you can open the copy on this computer.
 - Changes from another computer come in while Almirah is open.
-- Find anything by typing a few letters. Mark what you use most as a favourite.
+- Find anything by typing a few letters, then go on with Down or Enter. Mark what you use most as a favourite.
 - Almirah reminds you before a passport or a card expires. Put it off for a week or a month, or for good.
 - Write notes with headings, lists and links, and see how they will look. A list goes on when you press Enter.
 - Right-click a file, a folder or a record for everything you can do with it.
